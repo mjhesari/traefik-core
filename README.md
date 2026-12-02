@@ -26,6 +26,7 @@ docker compose --env-file ../.env down
 ## تنظیمات این شاخه
 
 - پروژهٔ Compose: `myserver-proxy`؛ نام کانتینر: `myserver-traefik`.
+- ایمیج پیش‌فرض از `ghcr.io/traefik/traefik` دریافت می‌شود. `TRAEFIK_IMAGE_REPOSITORY` منبع را مشخص می‌کند و `TRAEFIK_VERSION` نسخه را؛ برای Docker Hub منبع را روی `docker.io/library/traefik` بگذارید.
 - شبکهٔ مشترک: `myserver-proxy`؛ Traefik آن را می‌سازد و برنامه‌ها به‌صورت external مصرف می‌کنند.
 - فقط کانتینرهای دارای `traefik.enable=true` در پروژهٔ Compose با نام `myserver` کشف می‌شوند.
 - پورت‌های میزبان از `HTTP_PORT` و `HTTPS_PORT` خوانده می‌شوند؛ پیش‌فرض ۸۰ و ۴۴۳.

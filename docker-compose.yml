@@ -3,7 +3,7 @@ name: myserver-proxy
 services:
 
   traefik:
-    image: traefik:${TRAEFIK_VERSION:-v3.6.1}
+    image: ${TRAEFIK_IMAGE_REPOSITORY:-ghcr.io/traefik/traefik}:${TRAEFIK_VERSION:-v3.6.1}
     container_name: myserver-traefik
     restart: ${TRAEFIK_RESTART:-unless-stopped}
 
